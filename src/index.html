@@ -1,0 +1,72 @@
+<!-- Sebastian Castro - DEVOPS S8 - IACC -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AgendaTurnos - Portal de Horas Médicas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <h1>AgendaTurnos</h1>
+      <p>Portal informativo de reserva de horas médicas</p>
+      <span class="badge-status">● Estado del servicio: Operativo (v1.0)</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Especialidades y horarios disponibles (Simulación)</h2>
+      <div class="grid">
+        <article class="slot-card">
+          <h3>Medicina General</h3>
+          <p><strong>Profesional:</strong> Dra. Camila Rojas</p>
+          <p><strong>Bloques disponibles:</strong> 09:00 | 10:30 | 15:00</p>
+        </article>
+        <article class="slot-card">
+          <h3>Kinesiología</h3>
+          <p><strong>Profesional:</strong> Klgo. Matías Soto</p>
+          <p><strong>Bloques disponibles:</strong> 11:00 | 14:30 | 17:00</p>
+        </article>
+        <article class="slot-card">
+          <h3>Odontología</h3>
+          <p><strong>Profesional:</strong> Dra. Fernanda Silva</p>
+          <p><strong>Bloques disponibles:</strong> 08:30 | 12:00 | 16:30</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Solicitud de hora médica (Vista previa estática)</h2>
+      <form class="booking-form" onsubmit="event.preventDefault(); alert('Simulación estática: solicitud registrada en pantalla.');">
+        <div class="form-group">
+          <label for="paciente">Nombre completo del paciente</label>
+          <input type="text" id="paciente" placeholder="Ej. Juan Pérez" required>
+        </div>
+        <div class="form-group">
+          <label for="especialidad">Especialidad médica</label>
+          <select id="especialidad">
+            <option value="general">Medicina General</option>
+            <option value="kinesiologia">Kinesiología</option>
+            <option value="odontologia">Odontología</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="horario">Horario preferente</label>
+          <select id="horario">
+            <option value="09:00">09:00 hrs</option>
+            <option value="11:00">11:00 hrs</option>
+            <option value="15:00">15:00 hrs</option>
+          </select>
+        </div>
+        <button type="submit" class="btn-primary">Simular solicitud de hora</button>
+      </form>
+      <p class="footer-note">
+        Verificar disponibilidad técnica en <a href="verificacion.html">/verificacion.html</a>
+      </p>
+    </section>
+  </main>
+</body>
+</html>

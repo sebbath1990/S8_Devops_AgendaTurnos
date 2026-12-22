@@ -1,0 +1,11 @@
+# Sebastian Castro - DEVOPS S8 - IACC
+services:
+  agendaturnos-web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: agendaturnos-web:1.0.0
+    container_name: s8_agendaturnos_web
+    ports:
+      - "8080:80"
+    restart: unless-stopped
